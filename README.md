@@ -1,6 +1,5 @@
 ## Vishal Sharma
-
-Founding engineer shipping AI products. Low-latency backends, real-time systems, LLM agents, RAG and evals.
+##Founding engineer shipping AI products. Low-latency backends, real-time systems, LLM agents, RAG and evals.
 
 **[Sit or Start](https://sitorstart.ai)** · Founding engineer. Built the backend from scratch: low-latency APIs, caching, release pipeline, and reasoning models shipped with evals.
 
