@@ -10,11 +10,19 @@ Founding engineer shipping AI products. Low-latency backends, real-time systems,
 
 **[opinioX](https://github.com/vishal-811/probov2)** · Real-time opinion trading with an order-matching engine on WebSockets and Redis pub/sub.
 
-**Languages** · `TypeScript` `JavaScript` `Python` `SQL` `C++`  
-**Backend** · `Node.js` `Hono` `FastAPI` `WebSockets` `WebRTC` `BullMQ`  
-**Frontend** · `React` `Next.js` `Tailwind CSS`  
-**Data** · `PostgreSQL` `pgvector` `Redis` `MongoDB` `Neo4j`  
-**Infra** · `Docker` `Kubernetes` `AWS` `CI/CD`  
-**AI** · `LLMs` `Agentic systems` `RAG` `Evals`
+### Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,nodejs,fastapi,react,nextjs,tailwind,postgres,redis,mongodb,docker,kubernetes,aws,githubactions&perline=16" alt="TypeScript, JavaScript, Python, C++, Node.js, FastAPI, React, Next.js, Tailwind CSS, PostgreSQL, Redis, MongoDB, Docker, Kubernetes, AWS, GitHub Actions" />
+</p>
+
+| | |
+|---|---|
+| **Languages** | `TypeScript` `JavaScript` `Python` `SQL` `C++` |
+| **Backend** | `Node.js` `Hono` `FastAPI` `WebSockets` `WebRTC` `BullMQ` |
+| **Frontend** | `React` `Next.js` `Tailwind CSS` |
+| **Data** | `PostgreSQL` `pgvector` `Redis` `MongoDB` `Neo4j` |
+| **Infra** | `Docker` `Kubernetes` `AWS` `CI/CD` |
+| **AI** | `LLMs` `Agentic systems` `RAG` `Evals` |
 
 [LinkedIn](https://www.linkedin.com/in/vishalsharma811/) · [X](https://x.com/Vishal_811)
