@@ -17,4 +17,4 @@ Founding engineer shipping AI products. Low-latency backends, real-time systems,
 **Infra** · `Docker` `Kubernetes` `AWS` `CI/CD`  
 **AI** · `LLMs` `Agentic systems` `RAG` `Evals`
 
-[LinkedIn](https://www.linkedin.com/in/vishal-sharma-767289228/)
+[LinkedIn](https://www.linkedin.com/in/vishalsharma811/) · [X](https://x.com/Vishal_811)
